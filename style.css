@@ -1,0 +1,43 @@
+/* General reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(to right, #cee3e9, #867bff);
+    padding: 80px 20px;
+}
+
+/* Product cards */
+.product-card {
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+/* Change Shop Now button color */
+.btn-primary {
+    background-color: #a1aff7;   /* green */
+    border-color: #28a745;
+}
+
+/* Hover effect */
+.btn-primary:hover {
+    background-color: #a2dfb0;
+    border-color: hwb(133 13% 47%);
+}
+
+.text-white {
+    color: hwb(50 33% 1%) !important;
+}
+
